@@ -10,7 +10,7 @@ const persona = {
 };
 
 console.log(persona);
-console.log(persona.caminar());
+persona.caminar();
 
 const personaJSON = JSON.stringify(persona);
 console.log(personaJSON);
@@ -31,5 +31,4 @@ console.log(posicionManzana);
 
 const edades = [25, 30, 18, 15];
 const primerMenor = edades.find(edad => edad < 20);
-console.log(primerMenor); 
-
+console.log(primerMenor);
